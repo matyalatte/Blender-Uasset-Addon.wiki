@@ -26,7 +26,8 @@
 The addon supports inject function.<br>
 You can mod mesh and skeleton with the following steps.
 
-1. Select objects you want to inject.
+1. Select objects you want to inject.<br>
+   (You don't need to join meshes. It will take all selected meshes as an asset.)
 1. Open `Uasset` panel
 1. Select .uasset file you want to mod from `Select Source File`
 1. Select the version of assets from `UE version`.
