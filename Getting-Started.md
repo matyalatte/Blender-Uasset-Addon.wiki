@@ -43,3 +43,27 @@ But please note that there are some limitations.<br>
 - You can't inject materials and textures with this function.
 
 If you want to make more complicated mods, you should use UE to cook assets.
+
+## Export as fbx
+![export](https://user-images.githubusercontent.com/69258547/175324153-d163afcb-75c5-4e5c-a861-c1d0f83b8ecc.png)<br>
+You can export selected armatures and meshes as fbx.<br>
+It will use the standard export function.<br>
+But many export options are fixed to prevent user errors.<br>
+Fixed options are as follows.<br>
+You can see the description of options [here](https://docs.blender.org/api/current/bpy.ops.export_scene.html)
+```
+use_selection=True,
+use_active_collection=False,
+global_scale=global_scale,
+apply_unit_scale=True,
+apply_scale_options='FBX_SCALE_NONE',
+object_types=set(['ARMATURE','MESH']),
+use_mesh_modifiers=True,
+add_leaf_bones=False,
+primary_bone_axis='Y',
+secondary_bone_axis='X',
+armature_nodetype='NULL',
+bake_anim=False,
+axis_forward='-Z',
+axis_up='Y'
+```
