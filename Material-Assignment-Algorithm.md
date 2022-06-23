@@ -2,7 +2,7 @@ The inject function will reorder material ids by the following steps.<br>
 If it failed to assign materials in proper order, check the steps to understand how it assigns.
 
 ## Step1. Compare Slot Names
-Mesh assets have slot names for each material slots.<br>
+Mesh assets have slot names for each material slot.<br>
 If Blender materials have `slot_name` as custom properties, the addon will use it to assign materials.
 ![slot_name](https://user-images.githubusercontent.com/69258547/175257004-731ff56d-2c08-443a-9fd5-f08281e9d20b.png)
 
