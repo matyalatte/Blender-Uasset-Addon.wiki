@@ -54,7 +54,6 @@ You can see the description of options [here](https://docs.blender.org/api/curre
 ```
 use_selection=True,
 use_active_collection=False,
-global_scale=global_scale,
 apply_unit_scale=True,
 apply_scale_options='FBX_SCALE_NONE',
 object_types=set(['ARMATURE','MESH']),
