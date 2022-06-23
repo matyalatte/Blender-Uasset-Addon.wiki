@@ -11,7 +11,7 @@ If Blender materials have `slot_name` as custom properties, the addon will use i
 If there are unassigned materials, the addon will use material names to assign them.
 
 ## Step3. Compare Material Names Removed Suffix
-If there are still unassigned materials, the addon will removed suffix (`.xxx`) from material names and try to assign materials.
+If there are still unassigned materials, the addon will remove suffix (`.xxx`) from material names and try to assign materials.
 
 ## Step4. Assign Remains
 If there are still unassigned materials, the addon will assign them in the list order.
