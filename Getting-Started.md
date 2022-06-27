@@ -1,4 +1,5 @@
 ## Installation
+![install](https://user-images.githubusercontent.com/69258547/175916397-9ab5bab4-7523-420e-811d-1a11fddc3cdf.png)
 
 1. Update Blender if you are using Blender 2.7x.
 1. Download `blender_uasset_addon_*.zip` from [the releases page](https://github.com/matyalatte/Blender-Uasset-Addon/releases).
