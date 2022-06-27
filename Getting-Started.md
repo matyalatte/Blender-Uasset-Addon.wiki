@@ -16,11 +16,13 @@
 1. Click `Toggle Console` if you want to see the progress
 1. Click `Import Uasset`.
 1. Select the version of assets from `UE version`.
-1. Check `Load Texture` if you want to import texture files.
+1. Check `Load Texture` if you want to import texture files.<br>
+   \* Texture import will take a long time.<br>
+   \* Mesh asset files have no texture data. It needs material files and texture files to import textures.
+1. If you will export armatures as fbx, select `Centimeters` from `Scale > Unit Scale`<br>
+![unit](https://user-images.githubusercontent.com/69258547/175971893-c4944fb6-dfd7-430c-a92a-cb1a9bcd62aa.png)
 1. Select a `.uasset` file.
 
-\* Texture import will take a long time.<br>
-\* Mesh asset files have no texture data. It needs material files and texture files to import textures.
 
 ## Injection
 ![injection](https://user-images.githubusercontent.com/69258547/175280756-7faa7643-155a-47d7-aa50-b429a55cd23f.png)<br>
