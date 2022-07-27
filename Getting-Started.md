@@ -29,6 +29,7 @@
 The addon supports inject function.<br>
 You can mod mesh and skeleton with the following steps.
 
+1. Triangulate your mesh if it has non-triangle faces.
 1. Select objects you want to inject.<br>
    (You don't need to join meshes. It will take all selected meshes as an asset.)
 1. Open `Uasset` panel
