@@ -66,7 +66,6 @@ add_leaf_bones=False,
 primary_bone_axis='Y',
 secondary_bone_axis='X',
 armature_nodetype='NULL',
-bake_anim=False,
 axis_forward='-Z',
 axis_up='Y'
 ```
