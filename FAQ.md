@@ -1,13 +1,10 @@
 ## Imported a mesh asset, but can't see anything.
-Maybe the mesh is too big to display.<br>
+The mesh is too big to display.<br>
 Open `View` panel and change `Clip End`.<br>
 ![clipend](https://user-images.githubusercontent.com/69258547/175287336-c390031a-c7c1-4071-bd31-e1e7501ac709.png)
 
-## Cooked uasset with this plugin and UE4, but the asset is invisible in the game.
-Maybe a scaling issue of fbx I/O.<br>
-[FBX I/O Imports and exports objects with wrong scale transform](https://developer.blender.org/T70161)<br>
-<br>
-We can avoid the issue by changing unit scale.<br>
+## Ported fbx to UE4, but the asset is invisible in the game.
+You should change unit scale of the scene.<br>
 Select `Centimeters` as `Unit Scale` in import options.<br>
 ![unit](https://user-images.githubusercontent.com/69258547/175971893-c4944fb6-dfd7-430c-a92a-cb1a9bcd62aa.png)
 
