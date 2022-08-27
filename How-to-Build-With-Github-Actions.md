@@ -14,7 +14,7 @@ But please note that the available time for Github Actions is 2000 minutes per m
 ### 4. Enable actions
 <img src=https://user-images.githubusercontent.com/69258547/154954954-2816f461-eb5d-4813-bdc3-f37ce2feeee3.png width=500>
 
-### 5. Select `packaging` from workflows
+### 5. Select `build` from workflows
 <img src=https://user-images.githubusercontent.com/69258547/154954961-1bb8b185-c463-4241-b5d2-d2988cbb08be.png width=500>
 
 ### 6. Select a branch or a tag
