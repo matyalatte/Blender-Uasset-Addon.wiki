@@ -1,7 +1,7 @@
 The addon supports translation system.<br>
 You can easily add translation data for your language.<br>
 
-## Make a .json file
+## 1. Make a .json file
 Make translation data as a .json file.<br>
 The format is as follows.
 ```
@@ -17,8 +17,8 @@ The format is as follows.
     }
 }
 ```
-See `Japanese.json` for an example.
+See [`Japanese.json`](https://github.com/matyalatte/Blender-Uasset-Addon/blob/main/addons/blender_uasset_addon/translations/Japenese.json) for an example.
 
-## 2.Put in translation folder
+## 2. Put in translation folder
 Put the json file in `blender_uasset_addon/translations`.<br>
 Blender can use it to replace English text with your language.
